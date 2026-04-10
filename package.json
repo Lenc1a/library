@@ -1,0 +1,26 @@
+{
+  "name": "@lenc1a/library",
+  "version": "0.1.0",
+  "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/Lenc1a/library#readme",
+  "bugs": {
+    "url": "https://github.com/Lenc1a/library/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lenc1a/library.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "types": "dist/index.d.ts",
+  "files": ["dist/**/*"],
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
